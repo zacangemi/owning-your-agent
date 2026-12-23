@@ -6,7 +6,7 @@ A local agentic coding stack on dual RTX 3090s. [Hermes Agent](https://github.co
 - **Generation speed (Flash Attention enabled):** Qwen3.5-27B 28–36 tok/s · GLM-4.7-Flash 63–124 tok/s · measured at production context depth.
 - **Hardware envelope:** dual RTX 3090, $4,282 total rig.
 
-**Narrative writeup:** [blog post on blog.zacharycangemi.com](https://blog.zacharycangemi.com).
+**Narrative writeup:** [blog post on blog.zacharycangemi.com](https://blog.zacharycangemi.com/2026/05/20/owning-your-agent-part-1-local-agentic-work-with-hermes-on-dual-rtx-3090s/).
 **Full decision reasoning:** [`DECISIONS.md`](DECISIONS.md) — 32 decisions, ~5-minute scan.
 **Where this stack falls short:** [`LIMITATIONS.md`](LIMITATIONS.md).
 **How to reproduce:** [`METHODOLOGY.md`](METHODOLOGY.md).
